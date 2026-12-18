@@ -1,0 +1,21 @@
+{
+  "name": "cs3754-exercise2-fall2026",
+  "version": "1.0.0",
+  "description": "CS 3754 Fall 2026, Exercise 2: classes, inheritance, higher-order functions, and a useState hook",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "formatcheck": "prettier -c ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.8.1",
+    "vitest": "^4.0.18"
+  }
+}
