@@ -1,0 +1,6 @@
+admin1|TestPass123|Admin User
+sarah1|TestPass123|Sarah Marchosky
+student1|TestPass123|John Smith
+student2|TestPass123|Jane Doe
+guest1|TestPass123|Guest Account
+profiletest|TestPass123|Profile Test
